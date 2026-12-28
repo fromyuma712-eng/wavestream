@@ -26,6 +26,10 @@ MP3・M4A・MP4（動画）などの音声を、無圧縮の Linear PCM（WAV）
 
 外部からの読み込みはない。音声処理は Web Audio API のみで、第三者ライブラリを使っていない。書体 IBM Plex は HTML に埋め込んでいる（SIL Open Font License 1.1、[OFL.txt](OFL.txt)）。
 
+## AI の使用について
+
+このツールのコードは生成 AI の支援を受けて書いた。作者は要件（無圧縮 WAV への変換を端末内で完結させること）と動作の確認を担った。
+
 ## ライセンス
 
 MIT License（[LICENSE](LICENSE)）
