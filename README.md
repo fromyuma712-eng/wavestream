@@ -24,7 +24,7 @@ MP3・M4A・MP4（動画）などの音声を、無圧縮の Linear PCM（WAV）
 
 ## 依存
 
-Tailwind CSS・Font Awesome・Google Fonts をCDNから読み込む。音声処理は Web Audio API のみで、第三者ライブラリを同梱していない。
+外部からの読み込みはない。音声処理は Web Audio API のみで、第三者ライブラリを使っていない。書体 IBM Plex は HTML に埋め込んでいる（SIL Open Font License 1.1、[OFL.txt](OFL.txt)）。
 
 ## ライセンス
 
